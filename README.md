@@ -1,1 +1,1 @@
-# DBMS-Practical-Ritesh-Thakur-11182..
+DBMS-Practical-Ritesh-Kumar-11182/README.md
